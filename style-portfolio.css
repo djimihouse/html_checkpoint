@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: roboto, sans-serif;
+  
+}
+/* styling body */
+body {
+  background-color: #7A7A73;
+  padding: 5px;
+}
+.main-container
+{
+    width: 100%;
+    padding: 0px 5px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+.header
+{
+
+}
+.about
+{
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    border-radius: 5px 5px 0px 0px;
+    
+    /* flex: 1fr 1fr;     */
+}
+.about-description
+{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #003092;
+    border-radius: 5px 0px 0px 5px;
+    border-style: solid none none solid;
+    border-color: #F97A00;
+    border-width: 4px;
+    
+}
+.about-head
+{
+padding: 10px 30px;
+}
+.about-content
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    
+}
+.content-arrow
+{
+ padding-left: 10px;
+}
+.content-desc
+{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+    padding: 10px;
+}
+h4{
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 2,5rem;
+    color: #fff;
+}
+h5
+{
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    line-height: 1,5rem;
+    color: #fff;
+}
+h1
+{
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    line-height: 1,5rem;
+    color: #fff;
+}
+.content-desc-p, .content-more-p, .sc-net
+{
+    text-align: justify;
+    color: #fff;
+}
+.about-social-network
+{
+    padding: 10px 30px;
+}
+.icons-soc-network
+{
+    padding-top: 10px;
+}
+
+/* ---------------------------------------------------------
+                styling
+------------------------------------------------------------ */
+.about-image
+{
+    width: 50%;
+    background : url('./assests/images/2344359.jpg') no-repeat center / cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    border-radius: 0px 5px 5px 0px;
+    border-style: none solid solid none;
+    border-color: #F97A00;
+    border-width: 4px;
+}
+i
+{
+    color: #fff;
+}
+/* ---------------------------------------------------------
+                styling the separator of sections
+------------------------------------------------------------ */
+
+.section-seprator
+{
+    display:flex;
+    flex: auto auto auto;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    width: 100%;
+
+}
+.section-seprator hr
+{
+    width: 45%; 
+    
+}
+
+.section-seprator .fa-list-check
+{
+    width: 50px;
+    height: 50px;
+    color: #003092;
+    background-color: #F97A00;
+    border-radius: 50%;
+    padding: 18px 15px;
+}
+
+/* ---------------------------------------------------------
+                styling the works  section
+------------------------------------------------------------ */
+
+.works
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 5px;
+    background-color: #FFD700;
+}
+
+
+.works-content
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: start; 
+    padding: 10px 10px;
+    background-color: #fff;
+    border-radius: 5px;
+    /* align-items: stretch; */
+    
+}
+
+.work-cards
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 25%;
+    gap: 10px;
+    padding-top: 5px;
+    box-shadow: 0  3px 3px 0.5;
+    box-shadow: 5px 5px 15px -6px #000000;
+    border-radius: 5px 5px 0px 0px;
+}
+
+.card-work-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;   
+}
+.card-work-description
+{
+    border-style: none solid solid solid;
+    border-width: 5px;
+    border-color: #003092;
+    padding: 5px;
+    text-align: justify;
+    background-color: #FFf;
+}
+.card-work-logo, .card-work-title
+{
+    
+}
+
+
+/* styling icones */
+.fa-js
+{
+    color: #FFD700;
+}
+.fa-css3-alt
+{
+    color: #3D74B6;
+}
+.fa-html5
+{
+    color: #F97A00;
+}
+.fa-circle-check
+{
+    color: #78C841;
+}
+.fa-spinner
+{
+    color: #F97A00;
+}
+.fa-circle-xmark
+{
+    color: #ED3500;
+}
+ /* styling the text */
+ .date
+ {
+    font-size: 10px;
+    text-transform: capitalize;
+    color: #78C841;
+ }
+ .work-title
+ {
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #000;
+    font-weight: 500;
+ }
+ .card-work-description-p
+ {
+    font-size: 12px;
+    color: #000;    
+ }
+ .work-desc
+ {
+    font-size: 13px;
+    text-transform: capitalize;
+    color: #fff;
+    width: 300px;
+    overflow-wrap: break-word;
+    text-align: center;
+    
+ }
+.Btn-works
+{
+    padding: 10px 20px;
+    background-color: #FFC107;
+    color: #fff;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    text-transform: capitalize;
+    font-size: medium;
+}
+
+/* styling the resume section */
+.resume-container
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+aside
+{
+    max-width: 20%;
+}
+img
+{
+    width: 100%;
+}
+.resume-main
+{
+    width: 80%;
+}
